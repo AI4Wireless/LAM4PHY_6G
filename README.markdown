@@ -46,6 +46,12 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[WiFo-MiWorld](https://arxiv.org/abs/2612.04901)** (Dec 2026):  Wireless foundation model based multimodal sensing-communication world model.
+  
+  Paper Title : WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model
+  
+  Paper Authors: Xuanyu Liu, Xiang Cheng
+  
 - **[ExtLWMConnector-LLM](https://arxiv.org/abs/2610.34285)** (Oct 2026):  adapt to different MA configurations without structural redesign
   
   Paper Title : Synergizing Wireless Foundation Models and LLMs: A Multi-Task Framework for MA Systems
@@ -640,6 +646,12 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[KB-SemCom](https://arxiv.org/abs/2612.04878)** (Dec 2026):  Frozen LLM with knowledge-base-grounded tokenization for task-agnostic semantic communication.
+  
+  Paper Title : A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding
+  
+  Paper Authors: Shumin Yao, Aini Li, Jiaqiong Zhou, Hao Chen, Yaping Sun, Nan Ma, Xiaodong Xu
+  
 - **[UniSF-LLM](https://ieeexplore.ieee.org/abstract/document/11739395)** (Oct 2026):  Unified Spatial-Frequency Adapter for Channel Prediction
  
   Paper Title: `Enhancing LLM With Unified Spatial-Frequency Adapter for Channel Prediction`
