@@ -46,6 +46,12 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[ChannelFM-GT](https://arxiv.org/abs/2612.12853)** (Dec 2026):  Generative Transformer channel foundation model for environment-to-channel prediction from digital twins.
+  
+  Paper Title : ChannelFM-GT: A Generative Transformer-Based Channel Foundation Model for Full-Dimensional Channel Prediction from Digital Twin Environments
+  
+  Paper Authors: Zhen Zhang, Jianhua Zhang, Silu Xing, Yuxiang Zhang, Li Yu, Yichen Cai, Nan Cheng, Guangjin Pan, Yaru Fu
+  
 - **[WiFo-MiWorld](https://arxiv.org/abs/2612.04901)** (Dec 2026):  Wireless foundation model based multimodal sensing-communication world model.
   
   Paper Title : WiFo-MiWorld: Multimodal Sensing and Communication World Model with Wireless Foundation Model
