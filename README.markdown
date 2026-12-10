@@ -17,6 +17,7 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Overview
 - **[Large AI Models for Wireless Physical Layer](https://ieeexplore.ieee.org/document/11440327/) (Aug 2025): Jiajia Guo, Yiming Cui, Shi Jin, and Jun Zhang.**
 - **[Foundation Models for Wireless Communications: From PHY Intelligence to Network Autonomy](https://arxiv.org/abs/2606.06239) (June 2026): Le Liang, Jiajia Guo, Jun Zhang, Chan-Byoung Chae, Lu Lu, Shugong Xu, Octavia A. Dobre, Shi Jin, and Geoffrey Ye Li.**
+- **[The Road to Physical AI in Wireless Networks](https://arxiv.org/abs/2612.15067)** (Dec 2026): Afan Ali, Daniel Benevides da Costa, Ali Arshad Nasir.
 - **[Foundation Models for Wireless Localization: Pretraining, Adaptation, and Utilization](https://arxiv.org/abs/2608.30540)** (Aug 2026):Guangjin Pan, Jiajia Guo, Zheng Xing, Hui Chen, Chao-Kai Wen, Shi Jin, Henk Wymeersch.
 - **[Wireless Physical-Layer Foundation Models: Architectures, Learning Paradigms, Applications, and Deployment](https://arxiv.org/abs/2608.20486)** (Aug 2026): Mohammad Cheraghinia, Davide Buffelli, Liu Li, Mohammad Alhellani, Jaron Fontaine, Sattar Vakili, Mamoun Guenach, Eli De Poorter, Adnan Shahid.
 - **[6G Native AI and Channel Foundation Models](https://arxiv.org/abs/2608.14591)** (Aug 2026): Shugong Xu, Jun Jiang, Yuan Gao.
@@ -46,6 +47,18 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[RFGPT-S1](https://arxiv.org/abs/2612.14949)** (Dec 2026):  System-one RF language model with probabilistic decision head.
+  
+  Paper Title : RFGPT-S1: Toward System-One Radio-Frequency Language Models
+  
+  Paper Authors: Hang Zou, Hao Zhang, Anis Bara, Brahim Mefgouda, Yuhuan Lu, Samson Lasaulce, Dongfang Xu, Jun Zhang, Mérouane Debbah
+  
+- **[WWM](https://arxiv.org/abs/2612.14476)** (Dec 2026):  Multimodal JEPA world model for generalizable physical-layer tasks.
+  
+  Paper Title : Wireless World Model Toward AI-Native Air Interfaces: A Multimodal Foundation Model forGeneralizable Physical-Layer Intelligence
+  
+  Paper Authors: Yuhang Zhou, Xiaoran Liu, Xiaoying Zhang, Jun Xiong, Haitao Zhao
+  
 - **[ChannelFM-GT](https://arxiv.org/abs/2612.12853)** (Dec 2026):  Generative Transformer channel foundation model for environment-to-channel prediction from digital twins.
   
   Paper Title : ChannelFM-GT: A Generative Transformer-Based Channel Foundation Model for Full-Dimensional Channel Prediction from Digital Twin Environments
@@ -652,6 +665,12 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[CM-CEFM](https://arxiv.org/abs/2612.14490)** (Dec 2026):  LLM-based cross-modal foundation model for ISAC channel estimation.
+  
+  Paper Title : Explainable Cross-Modal Foundation Model for ISAC Channel Estimation
+  
+  Paper Authors: Peihao Dong, Renbin Li, Shen Gao, Qihui Wu
+  
 - **[KB-SemCom](https://arxiv.org/abs/2612.04878)** (Dec 2026):  Frozen LLM with knowledge-base-grounded tokenization for task-agnostic semantic communication.
   
   Paper Title : A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding
