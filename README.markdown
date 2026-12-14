@@ -17,6 +17,7 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Overview
 - **[Large AI Models for Wireless Physical Layer](https://ieeexplore.ieee.org/document/11440327/) (Aug 2025): Jiajia Guo, Yiming Cui, Shi Jin, and Jun Zhang.**
 - **[Foundation Models for Wireless Communications: From PHY Intelligence to Network Autonomy](https://arxiv.org/abs/2606.06239) (June 2026): Le Liang, Jiajia Guo, Jun Zhang, Chan-Byoung Chae, Lu Lu, Shugong Xu, Octavia A. Dobre, Shi Jin, and Geoffrey Ye Li.**
+- **[Foundation Models for Wireless Communication: Fundamentals, Challenges, and Future Directions, with Case Studies in Modulation Signal Constellation Diagram Analysis](https://doi.org/10.53941/aieng.2026.100023)** (AI Engineering, Nov 2026): Mohammad Rostami, Atik Faysal, Reihaneh Gh. Roshan, Nikhil Muralidhar, Yu-Dong Yao, Huaxia Wang.
 - **[The Road to Physical AI in Wireless Networks](https://arxiv.org/abs/2612.15067)** (Dec 2026): Afan Ali, Daniel Benevides da Costa, Ali Arshad Nasir.
 - **[Foundation Models for Wireless Localization: Pretraining, Adaptation, and Utilization](https://arxiv.org/abs/2608.30540)** (Aug 2026):Guangjin Pan, Jiajia Guo, Zheng Xing, Hui Chen, Chao-Kai Wen, Shi Jin, Henk Wymeersch.
 - **[Wireless Physical-Layer Foundation Models: Architectures, Learning Paradigms, Applications, and Deployment](https://arxiv.org/abs/2608.20486)** (Aug 2026): Mohammad Cheraghinia, Davide Buffelli, Liu Li, Mohammad Alhellani, Jaron Fontaine, Sattar Vakili, Mamoun Guenach, Eli De Poorter, Adnan Shahid.
@@ -47,6 +48,12 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[Ambient-RFFM](https://arxiv.org/abs/2612.18358)** (Dec 2026):  Contrastive pre-training on ambient Wi-Fi for RF fingerprinting.
+  
+  Paper Title : Data-Efficient RF Fingerprinting via Pre-Training on Ambient Over-the-Air Signals
+  
+  Paper Authors: Rui Pan, Guanxiong Shen, Linning Peng, Guolin Yin, Xinyu Qi, Liquan Chen
+  
 - **[RFGPT-S1](https://arxiv.org/abs/2612.14949)** (Dec 2026):  System-one RF language model with probabilistic decision head.
   
   Paper Title : RFGPT-S1: Toward System-One Radio-Frequency Language Models
