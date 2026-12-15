@@ -48,6 +48,36 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[LoRM-WFM](https://arxiv.org/abs/2612.22174)** (Dec 2026):  Wireless foundation model with low-rank masking pretraining strategy.
+  
+  Paper Title : Wireless Foundation Model with Low-Rank Masking Strategy
+  
+  Paper Authors: Wuxia Hu, Caili Guo, Yang Yang, Yuanhao Cui, Dong Wei, Chunyan Feng
+  
+- **[UniRM](https://arxiv.org/abs/2612.21531)** (Dec 2026):  Universal large model for multiband 3D radio map construction.
+  
+  Paper Title : UniRM: A Universal Large Model for Multiband 3D Radio Map Construction
+  
+  Paper Authors: Xinyue Jiang, Tong Li, Zhu Xiao, Ke Chen, Shuai Ma, Zhaocheng Wang, Keqin Li
+  
+- **[Prob3D-JEPA](https://arxiv.org/abs/2612.20446)** (Dec 2026):  Probabilistic 3D JEPA world model for hybrid digital-analog semantic communication.
+  
+  Paper Title : World Models as Non-Fading Diversity: Probabilistic 3D JEPA for Hybrid Digital-Analog Semantic Communication
+  
+  Paper Authors: Yunfan Bai, Yuwen Qian, Cheng Zeng, Yiyang Ni, Zhaohui Yang, Shuning Zhang, Feng Shu, Jun Li
+  
+- **[SRT-Repro](https://doi.org/10.1007/s11276-026-04267-4)** (Wireless Networks, Dec 2026):  System-aware reproducibility framework with self-supervised radio transformers.
+  
+  Paper Title : System-aware reproducibility framework with self-supervised radio transformers for intelligent wireless communication systems
+  
+  Paper Authors: Abuzar Khan, Ahmad Junaid, Maqsood Muhammad Khan, Ghassan Husnain
+  
+- **[Gen-Fi](https://doi.org/10.1145/3857966)** (Proceedings of the ACM on Interactive Mobile Wearable and Ubiquitous Technologies, Dec 2026):  Generative data synthesis framework for training wireless foundation models.
+  
+  Paper Title : Gen-Fi: A Generative Data Framework for Wireless Foundation Models
+  
+  Paper Authors: Guoquan Wu, Chao Cai, Menglan Hu, Tony Xiao Han, Tianyue Zheng
+  
 - **[Ambient-RFFM](https://arxiv.org/abs/2612.18358)** (Dec 2026):  Contrastive pre-training on ambient Wi-Fi for RF fingerprinting.
   
   Paper Title : Data-Efficient RF Fingerprinting via Pre-Training on Ambient Over-the-Air Signals
@@ -672,6 +702,18 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[PRD-Agent](https://arxiv.org/abs/2612.22426)** (Dec 2026):  Agentic 6G base station with predict, reconcile, direct skills over digital twin.
+  
+  Paper Title : Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations
+  
+  Paper Authors: Vlad C. Andrei, Aladin Djuhera, Xinyang Li, Amin Seffo, Ullrich J. Mönich, Holger Boche
+  
+- **[ALDIS](https://arxiv.org/abs/2612.21219)** (Dec 2026):  LLM coding agent that synthesizes end-to-end SDR transceiver links.
+  
+  Paper Title : Think Outside the Blocks: Generating Custom End-to-End Transceiver Links
+  
+  Paper Authors: Priam Alataris, Brandon Nguyen, Anton Xue, Joshua Jurgensmeier, Benjamin Peiffer, Kaushik Chowdhury, Sujay Sanghavi, Sanjay Shakkottai
+  
 - **[CM-CEFM](https://arxiv.org/abs/2612.14490)** (Dec 2026):  LLM-based cross-modal foundation model for ISAC channel estimation.
   
   Paper Title : Explainable Cross-Modal Foundation Model for ISAC Channel Estimation
