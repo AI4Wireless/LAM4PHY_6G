@@ -48,6 +48,12 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[SenseAll](https://doi.org/10.1109/twc.2026.3760868)** (IEEE Transactions on Wireless Communications, Dec 2026):  Cross-signal foundation model for versatile wireless sensing.
+  
+  Paper Title : SenseAll: A Cross-Signal Foundation Model for Versatile Wireless Sensing
+  
+  Paper Authors: Hanxiang He, Chun Tung Chou, Wen Song Hu, Mahbub Hassan, Rongfei Fan, Han Hu, Jian Yang, Jie Xu
+  
 - **[LoRM-WFM](https://arxiv.org/abs/2612.22174)** (Dec 2026):  Wireless foundation model with low-rank masking pretraining strategy.
   
   Paper Title : Wireless Foundation Model with Low-Rank Masking Strategy
@@ -702,6 +708,18 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[ISACMoE](https://arxiv.org/abs/2612.25446)** (Dec 2026):  Frozen multimodal encoders with CSI-anchored expert fusion for wireless inference.
+  
+  Paper Title : ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference
+  
+  Paper Authors: Md Raihan Uddin, Alireza Mohammadhosseini, Alireza Ebrahimi Dorcheh, Fatemeh Afghah
+  
+- **[LLM-CD](https://doi.org/10.1109/tcomm.2026.3759693)** (IEEE Transactions on Communications, Dec 2026):  LLM-inspired channel deduction for multi-satellite OTFS transmission.
+  
+  Paper Title : Large Language Model-Inspired Channel Deduction for Multi-Satellite Coordinated Transmission
+  
+  Paper Authors: Cheng Guo, Jian Jiao, Qingxi Liu, Ke Zhang, Ye Wang, Qinyu Zhang
+  
 - **[PRD-Agent](https://arxiv.org/abs/2612.22426)** (Dec 2026):  Agentic 6G base station with predict, reconcile, direct skills over digital twin.
   
   Paper Title : Predict, Reconcile, Direct: Three Skills for Digital-Twin Enabled Agentic 6G Base Stations
