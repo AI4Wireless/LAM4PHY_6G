@@ -48,6 +48,18 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[StruJEPA](https://arxiv.org/abs/2612.27688)** (Dec 2026):  Structure-masked JEPA for elastic AI-RAN inference and budget-aware deployment.
+  
+  Paper Title : StruJEPA for Elastic AI-RAN Inference: Structure-Masked Predictive Learning and Budget-Aware Deployment
+  
+  Paper Authors: Kuiyuan Ding, Caili Guo, Yang Yang, Jiangbo Dong, Dong Wei, Meng Zhang
+  
+- **[WFM Framework](https://arxiv.org/abs/2612.27269)** (Dec 2026):  Design framework and training pipeline for wireless foundation models with ISAC case study.
+  
+  Paper Title : Toward Wireless Foundation Models: Architecture, Training Pipeline, and Case Study
+  
+  Paper Authors: Feibo Jiang, Chaofan Shen, Li Dong, Kezhi Wang, Cunhua Pan, Xianbin Wang, Jiangzhou Wang
+  
 - **[SenseAll](https://doi.org/10.1109/twc.2026.3760868)** (IEEE Transactions on Wireless Communications, Dec 2026):  Cross-signal foundation model for versatile wireless sensing.
   
   Paper Title : SenseAll: A Cross-Signal Foundation Model for Versatile Wireless Sensing
