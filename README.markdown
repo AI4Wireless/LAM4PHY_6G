@@ -720,6 +720,12 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[AA-LMM-CE](https://arxiv.org/abs/2612.30137)** (Dec 2026):  Attitude-aware LMM-assisted channel estimation for UAV communications.
+  
+  Paper Title : Seeing the Channel Beyond Position: Attitude-Aware Large Multimodal Model-Assisted Channel Estimation for UAV Communications
+  
+  Paper Authors: Jiayang Wan, Yafei Wang, Jiawei Zhuang, Zheng Lin, Wenjin Wang, Shi Jin, Tony Q. S. Quek
+  
 - **[ISACMoE](https://arxiv.org/abs/2612.25446)** (Dec 2026):  Frozen multimodal encoders with CSI-anchored expert fusion for wireless inference.
   
   Paper Title : ISACMoE: Modality-Specific Expert Adaptation with CSI-Anchored Selective Fusion for Multimodal Wireless Inference
