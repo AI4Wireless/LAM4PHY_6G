@@ -48,6 +48,12 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[TempoWiMAE](https://arxiv.org/abs/2612.36836)** (Dec 2026):  Self-supervised spatiotemporal foundation model for dynamic CSI.
+  
+  Paper Title : TempoWiMAE: Self-Supervised Spatiotemporal Representation Learning for Wireless Channels
+  
+  Paper Authors: Mina Khadem, Sina Beyraghi, Giovanni Geraci
+  
 - **[StruJEPA](https://arxiv.org/abs/2612.27688)** (Dec 2026):  Structure-masked JEPA for elastic AI-RAN inference and budget-aware deployment.
   
   Paper Title : StruJEPA for Elastic AI-RAN Inference: Structure-Masked Predictive Learning and Budget-Aware Deployment
