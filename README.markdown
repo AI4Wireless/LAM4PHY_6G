@@ -726,6 +726,12 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[SCDI](https://arxiv.org/abs/2612.40522)** (Dec 2026):  Semantic-channel decoding interaction receiver with adaptive multimodal fusion for token communications.
+  
+  Paper Title : Semantic-Channel Decoding Interaction with Adaptive Multimodal Fusion for Task-Oriented Token Communications
+  
+  Paper Authors: Haoqin Zhao, Jiangbo Si, Zan Li, Zhengyang Xu, Jun Zheng, Tony Q.S. Quek
+  
 - **[AA-LMM-CE](https://arxiv.org/abs/2612.30137)** (Dec 2026):  Attitude-aware LMM-assisted channel estimation for UAV communications.
   
   Paper Title : Seeing the Channel Beyond Position: Attitude-Aware Large Multimodal Model-Assisted Channel Estimation for UAV Communications
