@@ -739,6 +739,12 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[LMM-UAV](https://arxiv.org/abs/2612.47588)** (Dec 2026):  Unified LMM architecture for low-altitude UAV communications with air-ground sensing.
+  
+  Paper Title : Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges
+  
+  Paper Authors: Jiayang Wan, Yafei Wang, Zheng Lin, Wenjin Wang, Shi Jin, Tony Q. S. Quek, Bjorn Ottersten
+  
 - **[SignalVLM](https://doi.org/10.3390/ai0004689419)** (AI, Dec 2026):  VLM for joint signal detection and modulation recognition.
   
   Paper Title : SignalVLM: Multimodal Enhanced Vision-Language Model for Joint Signal Detection and Modulation Recognition
