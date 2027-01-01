@@ -49,6 +49,12 @@ If there are any omissions in the collection of the papers, please feel free to 
 ## Native LAMs
 Native LAMs are built from scratch for wireless physical layer tasks, using extensive wireless datasets and Transformer architectures. Key examples include:
 
+- **[JEPA-Loc](https://arxiv.org/abs/2612.50227)** (Dec 2026):  JEPA world model for resource-efficient UE tracking and PRS allocation.
+  
+  Paper Title : JEPA-Loc: Learning to Track with Fewer Wireless Resources via World Models
+  
+  Paper Authors: Guangjin Pan, Zhiqiang Yuan, Minjie Tang, Lu Bai, Jeongwan Kang, Henk Wymeersch
+  
 - **[DopplerJEPA](https://arxiv.org/abs/2612.43888)** (Dec 2026):  Doppler-informed JEPA for mmWave radar human pose estimation.
   
   Paper Title : DopplerJEPA: Doppler-Informed Joint-Embedding Predictive Architecture for mmWave-Based Human Pose Estimation
@@ -739,6 +745,12 @@ Native LAMs are built from scratch for wireless physical layer tasks, using exte
 
 ## Pre-trained LAMs
 
+- **[Frozen-LLM RF Interface](https://arxiv.org/abs/2612.49949)** (Dec 2026):  Frozen LLM with complex I/Q tokenizer for signal cognition and wireless sensing.
+  
+  Paper Title : Frozen LLMs Meet Radio: Unifying Signal Cognition and Wireless Sensing
+  
+  Paper Authors: Wenhui Li, Zheyu Liu, Jiazhen Lei, Yuxin Sha, Xiaohua Tian
+  
 - **[LMM-UAV](https://arxiv.org/abs/2612.47588)** (Dec 2026):  Unified LMM architecture for low-altitude UAV communications with air-ground sensing.
   
   Paper Title : Large Multimodal Model-Empowered Low-Altitude UAV Communications: Architecture, Enabling Technologies, Applications, and Challenges
